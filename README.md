@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة enum_tools للغة APL
 
 مكتبة enum_tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `enum_tools`.
